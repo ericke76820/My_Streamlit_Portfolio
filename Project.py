@@ -93,27 +93,31 @@ st.markdown("---")
 # 定義作品資料
 projects = [
     {
-        "title": "Discord AI 助手 (串接 LM Studio)",
+        "title": "Discord Bot (串接 LM Studio)",
         "file": ASSETS_DIR / "project_discord.mp4",
         "desc": "展示 Discord AI 助手的實際互動過程，包含自然語言對話與特定指令的執行回饋。",
+        "url": "",
         "detail": "系統運行演示",
     },
     {
-        "title": "Discord AI 助手 - 核心架構",
+        "title": "Discord Bot - 核心架構",
         "file": ASSETS_DIR / "project_discord.png",
         "desc": "**技術堆疊：Python, discord.py, openai API, asyncio**\n\n負責處理大型語言模型與 Discord 伺服器之間的中介程式。利用 OpenAI 套件格式完美橋接 LM Studio 的本地端模型，並透過 `asyncio` 處理非同步訊息，確保多使用者對話時的順暢度。同時自行開發指令解析邏輯，實現不同觸發字元的對應功能。",
+        "url": "https://github.com/ericke76820/DISCORD_BOT",
         "detail": "核心程式碼展示",
     },
     {
         "title": "OpenClaw Web GUI 整合應用",
         "file": ASSETS_DIR / "project_openclaw.mp4",
         "desc": "展示透過 OpenClaw Dashboard 直接與後端 Ollama 模型進行互動與指令下達的流暢體驗。",
+        "url": "",
         "detail": "系統運行演示",
     },
     {
-        "title": "OpenClaw 終端機與背景服務部署",
+        "title": "本地 LLM 模型比較",
         "file": ASSETS_DIR / "project_openclaw.png",
-        "desc": "**技術堆疊：Ollama, OpenClaw, PowerShell**\n\n展示 OpenClaw Gateway 與背景服務的運行狀態。透過 Ollama 將大型語言模型（如 Qwen）部署於本地端，並將節點成功註冊至 OpenClaw Dashboard，實現無需依賴雲端資源的純本地端 AI 網頁控制中心。",
+        "desc": "**技術堆疊：Ollama, OpenClaw**\n\n使用 Ollama 與 OpenClaw 測試不同模型，觀察工具呼叫、數字處理與回覆表現，並整理實驗結果與限制。",
+        "url": "https://github.com/ericke76820/LMTestingReport",
         "detail": "伺服器運行狀態展示",
     }
 ]
@@ -147,6 +151,9 @@ for p in projects:
     with col_txt:
         st.subheader(f"🖼️ 作品說明")
         st.write(p["desc"])
+        if p["url"].strip():
+            st.subheader(f"作品連結:")
+            st.write(p["url"])
     
     st.markdown("---")
 
