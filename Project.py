@@ -28,7 +28,7 @@ with st.sidebar:
 st.title("👨‍💻 你好，我是 柯柏維", anchor="about")
 st.subheader("研究方向：電腦視覺、AI 應用與軟硬體整合")
 st.write("""
-目前為高雄大學電機系計算機組碩士生，畢業於國立屏東大學電腦與通訊學系。熟悉與常接觸 Python、C 並且涉略 Java，對人工智慧的落地應用與系統開發充滿熱情。
+目前為高雄大學電機系計算機組碩士生，畢業於國立屏東大學電腦與通訊學系。熟悉與常接觸 Python、C 並且涉獵 Java，對人工智慧的落地應用與系統開發充滿熱情。
 
 在大學在學期間除了扎實的資訊科學基礎（如資料結構、計算機組織），原本對於人工智慧感興趣的，透過大學專題讓我更了解人工智慧，決心研究所踏入研究這方面並且結合熱衷於動手實作的個性：
 * **軟硬體系統整合：** 曾參與開發智慧電控水果分級機，解決嵌入式系統與影像辨識模型的兼容性問題。
@@ -60,8 +60,8 @@ with col_info:
     st.write("""
     在這項專題中:
     - **我的負責範圍：機器學習、圖像處理與模型整合** 
-    - **系統流程：** 主體使用Raspberry Pi 4。當水果輸入後會先經過攝影機拍照且計算重量(HX711電子秤套件)。再將圖片交由訓練好的模型處理圖像分割，將分割好的圖片與重量進行計算。在交由電控原件依照水果等級分至相對應的區塊。
-    - **遇到的限制：**  訓練好的圖像分割模型與嵌入式系統的兼容性問題、機器學習環進、套件建置與衝突。
+    - **系統流程：** 主體使用Raspberry Pi 4。當水果輸入後會先經過攝影機拍照且計算重量(HX711電子秤套件)。再將圖片交由訓練好的模型處理圖像分割，將分割好的圖片與重量進行計算。再交由電控元件依照水果等級分至相對應的區塊。
+    - **遇到的限制：**  訓練好的圖像分割模型與嵌入式系統的兼容性問題、機器學習環境、套件建置與衝突。
     """)
     
     st.markdown("---")
@@ -102,7 +102,11 @@ projects = [
     {
         "title": "Discord Bot - 核心架構",
         "file": ASSETS_DIR / "project_discord.png",
-        "desc": "**技術堆疊：Python, discord.py, openai API, asyncio**\n\n負責處理大型語言模型與 Discord 伺服器之間的中介程式。利用 OpenAI 套件格式完美橋接 LM Studio 的本地端模型，並透過 `asyncio` 處理非同步訊息，確保多使用者對話時的順暢度。同時自行開發指令解析邏輯，實現不同觸發字元的對應功能。",
+        "desc": "**技術堆疊：Python、discord.py、OpenAI Python SDK、asyncio**\n\n"
+                "使用 discord.py 處理 Discord 互動，並透過 OpenAI Python SDK "
+                "連接 LM Studio 的本地模型，實作 AI 對話與工具呼叫。"
+                "工具包含網路搜尋、目錄分析與依允許清單開啟網頁；"
+                "同時使用 asyncio 處理非同步訊息。",
         "url": "https://github.com/ericke76820/DISCORD_BOT",
         "detail": "核心程式碼展示",
     },
@@ -116,7 +120,7 @@ projects = [
     {
         "title": "本地 LLM 模型比較",
         "file": ASSETS_DIR / "project_openclaw.png",
-        "desc": "**技術堆疊：Ollama, OpenClaw**\n\n使用 Ollama 與 OpenClaw 測試不同模型，觀察工具呼叫、數字處理與回覆表現，並整理實驗結果與限制。",
+        "desc": "**技術堆疊：Ollama, OpenClaw, PowerShell**\n\n圖為展示 OpenClaw Gateway 與背景服務的運行狀態。透過 Ollama 將大型語言模型（如 Qwen）部署於本地端，並將節點成功註冊至 OpenClaw Dashboard，實現無需依賴雲端資源的純本地端 AI 網頁控制中心。使用 Ollama 與 OpenClaw 測試不同模型，觀察工具呼叫、數字處理與回覆表現，並整理實驗結果與限制。",
         "url": "https://github.com/ericke76820/LMTestingReport",
         "detail": "伺服器運行狀態展示",
     }
