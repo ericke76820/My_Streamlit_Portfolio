@@ -112,7 +112,7 @@ projects = [
     },
     {
         "title": "OpenClaw Web GUI 整合應用",
-        "file": ASSETS_DIR / "project_openclaw.mp4",
+        "file": ASSETS_DIR / "project_openclaw_decode.mp4",
         "desc": "展示透過 OpenClaw Dashboard 直接與後端 Ollama 模型進行互動與指令下達的流暢體驗。",
         "url": "",
         "detail": "系統運行演示",
